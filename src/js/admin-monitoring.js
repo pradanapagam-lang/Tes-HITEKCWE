@@ -1,6 +1,7 @@
 import { supabase } from '../lib/supabase.js';
 import { escHtml } from '../lib/sanitize.js';
 import { requireRole, signOutAndRedirect } from '../lib/auth-guard.js';
+import '../lib/analytics.js';
 
 let activeFilter = 'semua';
 

@@ -2,6 +2,7 @@ import { supabase } from '../lib/supabase.js';
 import { escHtml } from '../lib/sanitize.js';
 import { requireRole, applyComfortMode, signOutAndRedirect } from '../lib/auth-guard.js';
 import { compressImage } from './image-compress.js';
+import '../lib/analytics.js';
 
 const URGENCY_RANK = {
   'Darurat/Bahaya': 1,

@@ -4,6 +4,7 @@ import {
   getCurrentSessionProfile,
   getHomePathForRole,
 } from '../lib/auth-guard.js';
+import '../lib/analytics.js';
 
 const feedbackEl = document.getElementById('auth-feedback');
 const feedbackTextEl = document.getElementById('auth-feedback-text');
