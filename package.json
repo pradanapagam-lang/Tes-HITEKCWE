@@ -15,6 +15,7 @@
     "vite": "^6.0.7"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.47.10"
+    "@supabase/supabase-js": "^2.47.10",
+    "@vercel/analytics": "^2.0.1"
   }
 }
